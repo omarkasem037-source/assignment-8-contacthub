@@ -1,0 +1,179 @@
+:root {
+  --purple: #7c3aed;
+  --indigo: #4f46e5;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body {
+  overflow-x: hidden;
+  transition: background-color 0.25s var(--ease);
+}
+
+.text-purple {
+  color: var(--purple) !important;
+}
+
+/* Translucent Glass Navbar */
+.glass-navbar {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.07);
+  transition:
+    background-color 0.25s var(--ease),
+    box-shadow 0.25s var(--ease);
+}
+
+/* Brand & Gradient Button */
+.brand-box {
+  width: 42px;
+  height: 42px;
+  background: linear-gradient(135deg, var(--purple), var(--indigo));
+  box-shadow: 0 8px 18px -6px rgba(124, 58, 237, 0.5);
+}
+
+#addContactBtn {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+#addContactBtn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px -6px rgba(124, 58, 237, 0.5);
+}
+
+.btn-purple {
+  background: linear-gradient(90deg, var(--purple), var(--indigo));
+  color: #fff;
+  border: none;
+}
+
+.btn-purple:hover,
+.btn-purple:focus {
+  color: #fff;
+  filter: brightness(1.06);
+}
+
+/* Icons & Avatars */
+.stat-icon {
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+}
+
+.side-icon {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+}
+
+.contact-avatar {
+  width: 54px;
+  height: 54px;
+  background: linear-gradient(135deg, #d946ef, #db2777);
+}
+
+.avatar-preview {
+  width: 90px;
+  height: 90px;
+  background: linear-gradient(135deg, #60a5fa, #2563eb);
+}
+
+.action-btn {
+  width: 34px;
+  height: 34px;
+  border: none;
+  background-color: transparent;
+  color: #6b7280;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.action-btn.action-fav:hover,
+.action-btn[title="Favorite"]:hover {
+  background-color: #fef3c7;
+  color: #ffb900;
+}
+
+.action-btn.action-emergency:hover,
+.action-btn[title="Emergency"]:hover {
+  background-color: #eef2ff;
+  color: #e11d48;
+}
+
+.action-btn.action-edit:hover,
+.action-btn[title="Edit"]:hover {
+  background-color: #f3f4f6;
+  color: #4f46e5;
+}
+
+.action-btn.action-delete:hover,
+.action-btn[title="Delete"]:hover {
+  background-color: #f3f4f6;
+  color: #dc2626;
+}
+
+/* Hover & Smooth Transitions */
+.lift-hover {
+  transition:
+    transform 0.22s var(--ease),
+    box-shadow 0.22s var(--ease);
+}
+
+.lift-hover:hover {
+  box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.12) !important;
+}
+
+@media (min-width: 1200px) {
+  .sticky-sidebar {
+    position: sticky;
+    top: 96px;
+  }
+}
+
+/* Subtle Ambient Background Orbs */
+.bg-ambient {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(75px);
+  opacity: 0.45;
+}
+
+.orb-1 {
+  width: 340px;
+  height: 340px;
+  top: -120px;
+  right: -120px;
+  background: #bfdbfe;
+}
+
+.orb-2 {
+  width: 380px;
+  height: 380px;
+  top: 45%;
+  left: -140px;
+  background: #ddd6fe;
+}
+
+.orb-3 {
+  width: 320px;
+  height: 320px;
+  bottom: -120px;
+  right: 25%;
+  background: #a7f3d0;
+}
+
+#searchInput:focus {
+  border: 1px solid var(--purple);
+  box-shadow: 0 0 0 0.2rem rgba(124, 58, 237, 0.18) !important;
+}
